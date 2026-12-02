@@ -48,6 +48,14 @@ jobs:
       - name: Generar la web
         run: python build.py --content contenido --out dist --base "${{ steps.pages.outputs.base_path }}" --site-url "${{ steps.pages.outputs.origin }}"
 
+      # Agendas del equipo: imagen y enlace corto con vista previa de cada persona que tenga su agenda activa en el Hub.
+      # Si falla, el Help Center se publica igual.
+      - name: Agendas del equipo
+        continue-on-error: true
+        run: |
+          pip install pillow cairosvg
+          python agendas.py --out dist --site "${{ steps.pages.outputs.origin }}${{ steps.pages.outputs.base_path }}"
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
