@@ -1,6 +1,6 @@
 ---
 icon: party-horn
-origen: 5a9e1f5b3001
+origen: 8183d3acd017
 ---
 # Come impostare i prezzi dei festivi
 
@@ -28,7 +28,9 @@ Ecco i passaggi da seguire:
 {% step %}
 ### Creare il calendario dei prezzi dei festivi
 
-Salta questo passaggio se ne hai già uno per i festivi, o se il festivo userà prezzi già esistenti (per esempio, quelli del fine settimana).
+{% hint style="warning" %}
+**Questo passaggio serve solo per creare prezzi nuovi.** Se il festivo userà prezzi che hai già creato (per esempio, quelli del fine settimana) o hai già un calendario dei festivi, **non creare niente**: salta questo passaggio e vai direttamente ad **Aggiungere i giorni festivi**.
+{% endhint %}
 
 * Clicca su :heavy\_plus\_sign:.
 *   Si apre questa finestra:

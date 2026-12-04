@@ -1,6 +1,6 @@
 ---
 icon: party-horn
-origen: 5a9e1f5b3001
+origen: 8183d3acd017
 ---
 # Comment définir les prix des jours fériés
 
@@ -28,7 +28,9 @@ Voici les étapes à suivre :
 {% step %}
 ### Créer le calendrier de prix des jours fériés
 
-Passez cette étape si vous en avez déjà un pour les jours fériés, ou si le jour férié utilisera des prix existants (par exemple, ceux du week-end).
+{% hint style="warning" %}
+**Cette étape sert uniquement à créer de nouveaux prix.** Si le jour férié utilisera des prix que vous avez déjà créés (par exemple, ceux du week-end) ou si vous avez déjà un calendrier des jours fériés, **ne créez rien** : passez cette étape et allez directement à **Ajouter les jours fériés**.
+{% endhint %}
 
 * Cliquez sur :heavy\_plus\_sign:.
 *   Cette fenêtre s'ouvre :
