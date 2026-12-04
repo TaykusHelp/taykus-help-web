@@ -1,6 +1,6 @@
 ---
 icon: party-horn
-origen: 17c42901de25
+origen: 5a9e1f5b3001
 ---
 # How to set holiday prices
 
@@ -38,6 +38,9 @@ Skip this step if you already have a holiday one, or if the holiday will use exi
     * **Name:** _Holiday_.
     * **Priority:** it must be higher than the others. We recommend _100_.
     * Don't fill in anything else and click **Save**.
+*   Add the time slots with the holiday prices to this calendar. It works the same as in any price calendar: follow the **Add the price time slots** step in this article:
+
+    <a href="como-poner-precios-al-horario.md" class="button primary">How to set prices for the schedule</a>
 {% endstep %}
 
 {% step %}

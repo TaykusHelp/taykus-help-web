@@ -1,6 +1,6 @@
 ---
 icon: party-horn
-origen: 17c42901de25
+origen: 5a9e1f5b3001
 ---
 # Comment définir les prix des jours fériés
 
@@ -38,6 +38,9 @@ Passez cette étape si vous en avez déjà un pour les jours fériés, ou si le 
     * **Nom :** _Férié_.
     * **Priorité :** elle doit être supérieure à celle des autres. Nous vous conseillons _100_.
     * Ne remplissez rien d'autre et cliquez sur **Sauvegarder**.
+*   Ajoutez à ce calendrier les tranches avec les prix du jour férié. Cela se fait comme dans n'importe quel calendrier de prix : suivez l'étape **Ajouter les tranches de prix** de cet article :
+
+    <a href="como-poner-precios-al-horario.md" class="button primary">Comment mettre des prix sur l'horaire</a>
 {% endstep %}
 
 {% step %}
