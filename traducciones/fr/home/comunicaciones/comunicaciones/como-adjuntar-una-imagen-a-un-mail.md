@@ -1,41 +1,58 @@
 ---
-origen: bf22b1e58366
+origen: 76afea342e72
 ---
-
 # Comment joindre une image à un e-mail
 
 Vous pouvez inclure des images dans les e-mails envoyés depuis Taykus pour personnaliser vos communications et les rendre plus visuelles.
 
-Pour insérer une image, elle doit d'abord être publiée sur internet, car l'éditeur l'ajoute à partir de son adresse (URL). Le plus simple est de la téléverser dans la galerie du club et d'y copier son adresse.
-
-### Vidéo explicative
-
-{% embed url="https://youtu.be/NGbdNmuGzqo" %}
+Pour insérer une image, vous devez d'abord la téléverser dans l'onglet **Fichiers** de Communications, car l'éditeur l'ajoute à partir de son adresse (URL).
 
 Voici les étapes à suivre :
 
 {% stepper %}
 {% step %}
-### Téléversez l'image dans la galerie du club
+### Accès aux Fichiers
 
-* Téléversez l'image dans la galerie de la zone client du club. Pour savoir comment, consultez cet article :
+* Cliquez sur l'icône ⚙ en haut à droite et ouvrez **Paramètres**.
+*   Cliquez sur **Communications**.<br>
 
-<a href="https://app.gitbook.com/s/V0h7jTfpeuZY1RmPEtNK/configuracion/zona-de-jugadores#galeria" class="button primary">Comment ajouter une image à la galerie</a>
+    <figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+* Ouvrez l'onglet **Fichiers**.
+{% endstep %}
+
+{% step %}
+### Téléversez l'image
+
+*   Cliquez sur le crayon <i class="fa-pen">:pen:</i> à côté de **Fichiers**.<br>
+
+    <div align="left"><figure><img src="../.gitbook/assets/archivos-lapiz.png" alt=""><figcaption></figcaption></figure></div>
+*   La fenêtre **Téléverser des fichiers** s'ouvre. Cliquez sur le cadre **CLICK OR DROP** ou faites-y glisser l'image.<br>
+
+    <figure><img src="../.gitbook/assets/archivos-subir.png" alt=""><figcaption></figcaption></figure>
+
+    > **Important :** l'image ne peut pas dépasser **0,3 Mio**. Si elle est plus lourde, elle ne pourra pas être ajoutée.
+*   Si vous avez cliqué sur le cadre, cherchez l'image sur votre ordinateur, sélectionnez-la et cliquez sur **Ouvrir**.<br>
+
+    <figure><img src="../.gitbook/assets/archivos-abrir.png" alt=""><figcaption></figcaption></figure>
+*   L'image s'affiche sous le cadre. Cliquez sur l'icône d'enregistrement <i class="fa-floppy-disk">:floppy-disk:</i>.<br>
+
+    <figure><img src="../.gitbook/assets/archivos-guardar.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Copiez l'adresse de l'image
 
-* Ouvrez le site de votre club et trouvez l'image dans la galerie, en bas de la page.
-* Faites un clic droit dessus et sélectionnez **Copier l'adresse de l'image**.
+*   L'image apparaît dans l'onglet **Fichiers**. Cliquez sur **Copier le lien dans le presse-papiers**, au-dessus de l'image. Son adresse (URL) est copiée.<br>
 
-> **Important :** copiez l'adresse de l'image, pas l'image elle-même.
+    <figure><img src="../.gitbook/assets/archivos-copiar-enlace.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Sélectionnez les destinataires
 
-*   Allez dans le menu latéral gauche, sélectionnez **Clients** et cochez les clients à qui envoyer l'e-mail. Vous pouvez utiliser les filtres de chaque colonne. Pour plus de détails, consultez [Comment envoyer un e-mail groupé aux clients](../../jugadores/jugadores/como-enviar-un-correo-masivo-a-clientes.md).<br>
+*   Allez dans le menu latéral gauche, sélectionnez **Clients** et cochez les clients à qui envoyer l'e-mail. Vous pouvez utiliser les filtres de chaque colonne. Pour plus de détails, consultez cet article :
+
+    <a href="../../jugadores/jugadores/como-enviar-un-correo-masivo-a-clientes.md" class="button primary">Comment envoyer un e-mail groupé aux clients</a>
 
     <figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 *   Cliquez sur l'icône de l'enveloppe et choisissez **Email**.<br>
