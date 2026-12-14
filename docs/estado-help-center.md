@@ -1,6 +1,6 @@
 # Taykus Help Center (nuevo): estado del proyecto
 
-Actualizado: 9 dic 2026
+Actualizado: 14 dic 2026
 
 ## Cómo está montado
 - Los artículos se escriben en GitBook (taykus-help-center.gitbook.io).
@@ -10,6 +10,8 @@ Actualizado: 9 dic 2026
 - Chat de claude.ai (desde 20 oct): instalado el "Claude Github MCP Connector" en la cuenta TaykusHelp, así que se puede leer y guardar texto en los dos repositorios. No puede subir imágenes (Valeria las sube en GitHub con "Add file › Upload files" en la rama), ni borrar ramas, ni lanzar la publicación de la web. Desde Claude Code sí se puede todo.
 - Publicar desde el chat: Claude crea la rama y guarda (si son muchos archivos, Valeria los sube arrastrando la carpeta en GitHub y Claude comprueba que todo coincide); Valeria crea la petición en GitHub (Compare & pull request › Create pull request, porque el formulario del chat no le aparece) y Claude la pasa a main. Primero artículos, después web.
 - Textos de portada, correo de soporte, descripciones e iconos de módulos: `config/site.yaml` (apartados `en`, `it` y `fr`).
+- Hoja de Google "Artículo del Help Center pendientes" (Drive de Valeria, la usa con sus compañeros; columnas Artículo, Estado, Localización del artículo). Desde el 14 dic Valeria conectó Google Sheets: Claude puede escribir en ella directamente. Al terminar artículos nuevos o cambios, añadir o actualizar sus filas. Enlace = dirección de la web en español (módulo/ruta/ sin repetir la carpeta del módulo).
+- Desde Claude Code la web publicada no se puede abrir (la red de la sesión no permite taykushelp.github.io): la comprueba Valeria.
 
 ## Versión en inglés (publicada 16 oct)
 - Selector ES / EN en la cabecera (también en móvil). Inglés en /en/ con las mismas direcciones que en español. La web recuerda si el visitante eligió inglés.
@@ -63,6 +65,7 @@ Actualizado: 9 dic 2026
   - Academias (menú de Configuración) | Accademie | Académies | No está en el Excel
   - Roles que vienen creados (Admin Centro, Recepción, Profesor, Soporte Taykus) | se dejan en español | se dejan en español | Son datos del club, no textos del panel; no sé si salen traducidos
   - Lenguaje preferido / Página de inicio (usuario) | Lingua preferita / Pagina iniziale | Langue préférée / Page d'accueil | No están en el Excel
+  - Desactivar usuario / Reactivar usuario / Activo / Inactivo / Cerrar (ventana), 14 dic | Disattiva utente / Riattiva utente / Attivo / Inattivo / Chiudere | Désactiver l'utilisateur / Réactiver l'utilisateur / Actif / Inactif / Fermer | Sin Excel a mano; en inglés: Deactivate user / Reactivate user / Active / Inactive / Close
   - Campos del extra automático: Fecha de inicio, Hora de inicio, Hora de fin, Recurrencia anual | Data di inizio, Ora di inizio, Ora di fine, Ricorrenza annuale | Date de début, Heure de début, Heure de fin, Récurrence annuelle | No están en el Excel
   - Anticipación en minutos (recordatorio) | Anticipo in minuti | Anticipation en minutes | No está en el Excel
   - Campos del grupo de recursos y de las pistas (No Deporte, Intervalos en minutos, Modifica nivel, Alto celda calendario, Mostrar jugadores, Discontinuado, Mostrar iniciales participantes, Máximo tiempo entre reservas online, Espacio entre reservas en apertura/cierre, Tiempo mín. entre reservas admin, Hora inicio día, Tipo de pista, Suelo/pared) | traducidos por Claude | traducidos por Claude | No están en el Excel
@@ -95,7 +98,7 @@ Actualizado: 9 dic 2026
 - Manual de identidad Taykus: azul #055AE2, celeste #18BBEA, azul noche #011733, degradado Taykus. Poppins para textos, Montserrat solo en el logotipo.
 
 ## Hecho
-- 17 módulos, 205 artículos, 27 con vídeo.
+- 18 módulos, 214 artículos, 26 con vídeo (14 dic).
 - Pasos numerados, pestañas (se ocultan las vacías), vídeos que cargan al pulsar, imágenes ampliables, índice del artículo, relacionados, "¿Te ha sido útil?".
 - Buscador con tolerancia a faltas, fragmento resaltado y filtros por módulo y "con vídeo". En inglés tiene su propio índice.
 - Artículos antiguos pasados a pasos (5 oct): cerrar una pista, Display, crear jugador, recargar bono, correo masivo, tipos de jugador.
@@ -118,13 +121,16 @@ Actualizado: 9 dic 2026
 - Cerrar entre dos fechas (22 oct): artículo nuevo "Cómo cerrar el club entre dos fechas" (Configuración › Reservas › Horarios), con un horario aparte. "Cómo cerrar un día" enlaza a él.
 - "Cómo anular una venta desde la ficha del jugador" (Jugadores › Fichas de jugador), con traducción; enlazado desde "Cómo anular una venta desde Líneas".
 - "Cómo adjuntar una imagen a un mail" (Comunicaciones), 9 dic: ya no se hace con la galería; ahora se sube en Configuración › Comunicaciones › Archivos. Quitado el vídeo. Capturas nuevas de Valeria (archivos-lapiz, archivos-subir, archivos-abrir, archivos-guardar, archivos-copiar-enlace), recortadas para que no salga su nombre; acceso con la captura de siempre (image.png). Enlace a correo masivo pasado a botón. Traducido a inglés, italiano y francés. Esta vez Claude (Claude Code) subió las capturas a GitHub.
+- Hoja de pendientes al día (14 dic), escrita por Claude con el conector de Google Sheets: quitadas las 3 filas de Taykus Coach (enlaces muertos) y añadidas 104 filas (todo lo creado o cambiado desde el 5 oct que faltaba; títulos repetidos con el sitio entre paréntesis). 199 filas.
+- "Cómo desactivar un usuario" (Configuración › Usuarios), 14 dic: desde la lista (columna Activo) o desde la ficha, ventana de confirmación, aviso de profesor y cómo reactivar. Capturas de Valeria: usuario-desactivar-lista, usuario-desactivar-ficha (nombre del club difuminado), usuario-desactivar-confirmar, usuario-reactivar-lista. Traducido a inglés, italiano y francés. Añadido a la hoja de pendientes.
 
 ## Datos confirmados por Valeria (para no volver a preguntar)
 - Prioridad de horarios y precios por calendario: gana el número más alto. Entre semana el más bajo, fin de semana mayor, festivo/cerrado el más alto (100).
 - Marcas: etiquetas libres para filtrar (normalmente el fabricante, pero el nombre es libre).
 - Bono de horas: Tipo de cantidad = Unidades. Los bonos se guardan con Guardar.
 - Recursos: "No Deporte" se elige en el campo Deporte. "Máximo tiempo entre reservas online" = hueco libre mínimo permitido entre reservas online.
-- Usuarios: sale directamente en el desplegable del engranaje (no dentro de Configuración).
+- Usuarios: sale directamente en el desplegable del engranaje (no dentro de Configuración). Crear un usuario sigue igual (14 dic).
+- Desactivar usuario (14 dic): desde la lista (columna Activo, botón "Desactivar usuario"; si no se ve, agrandar la columna) o desde la ficha (clic en el Id, botón junto a Activo). Sale ventana "Desactivar usuario" con OK y Cerrar; si es profesor avisa de que deja de aparecer en los calendarios de academia y que sus clases y reservas se conservan. Se cierran todas sus sesiones, también en Taykus Pro, y no puede entrar hasta que se reactive. Queda "Inactivo"; se reactiva con "Reactivar usuario" en la lista. Sigue apareciendo con su nombre en el histórico (sin poner ejemplo). Se dice que desactivar no es lo mismo que borrar, sin explicar el borrado.
 - Acceso de profesores: https://<club>.taykus…/teachers/login
 - Ventanas de empresa del club y empresa cliente son prácticamente idénticas.
 - Códigos promocionales: Cantidad = el mismo código se crea N veces (= N usos), máximo 1000. Empieza por (prefijo) o Texto exacto (código fijo), solo uno. Fechas vacías = activo ya / no caduca. Límite por cliente: no se menciona. Productos permitidos: se añaden después de crear, dentro de la promoción (clic en id › scroll › + › Producto › Guardar); sin productos = vale para todos. "Copiar productos a…" = desde la promoción que los tiene hacia otra; "Copiar productos desde…" = desde la nueva, traerlos de otra.
@@ -160,7 +166,7 @@ Actualizado: 9 dic 2026
 - Imagen en un mail: Configuración › Comunicaciones › pestaña Archivos › lápiz › Subir Archivos (recuadro CLICK OR DROP, o arrastrar) › Abrir › icono de guardar. La imagen sale en Archivos con el botón "Copiar enlace al porta papeles" (se copia la URL), que se pega en Insertar imagen › URL del correo. Límite: 0,3 MiB, el mismo que la galería. Plantillas y formatos: no se mencionan.
 
 ## Criterios de redacción (acordados)
-- Reutilizar capturas que ya existan para los pasos de acceso (menú lateral de Calendario, Jugadores, Comunicaciones, Ventas › Cuotas, Configuración › Ventas o Reservas…), sin pedirlas de nuevo. Solo dentro del mismo módulo: cada módulo es un espacio distinto de GitBook y no puede usar imágenes de otro. Ejemplos: Calendario `image (65).png` (menú) e `image (38).png` (elegir día); Ventas › Cuotas `cuotas-listado.png`; Comunicaciones › Plantillas Email `image (4).png`; Comunicaciones › Emails `reenviar-acceso-emails.png`.
+- Reutilizar capturas que ya existan para los pasos de acceso (menú lateral de Calendario, Jugadores, Comunicaciones, Ventas › Cuotas, Configuración › Ventas o Reservas…), sin pedirlas de nuevo. Solo dentro del mismo módulo: cada módulo es un espacio distinto de GitBook y no puede usar imágenes de otro. Ejemplos: Calendario `image (65).png` (menú) e `image (38).png` (elegir día); Ventas › Cuotas `cuotas-listado.png`; Comunicaciones › Plantillas Email `image (4).png`; Comunicaciones › Emails `reenviar-acceso-emails.png`; Configuración › Usuarios `image (64).png` (engranaje › Usuarios).
 - No fusionar una rama de revisión hasta que Claude confirme que está completa (cambios y capturas). Desde el chat con el conector de GitHub, las capturas las sube Valeria; desde Claude Code (sesión con los repositorios clonados), Claude sí las sube (9 dic).
 - Introducción de 1–2 frases, "A continuación, se detallan los pasos a seguir:", pasos con stepper.
 - Tú/imperativo ("Clica", "Selecciona"), menú lateral izquierdo, botones en negrita.
@@ -168,20 +174,21 @@ Actualizado: 9 dic 2026
 - Avisos como cita "> **Importante:**". No tocar imágenes ni vídeos (salvo capturas nuevas que mande Valeria).
 - Revisión de Valeria antes de publicar: página de antes/después con las dudas numeradas; ella responde por número en el chat. Números de dudas y pasos en azul, como en la web. En revisiones de traducciones: original y traducciones lado a lado, términos con duda resaltados con su número y pendientes de confirmar en amarillo.
 - Enlaces a otros artículos: siempre como botón `<a href="ruta.md" class="button primary">Título real del artículo</a>`, sin icono. Si el enlace va en mitad de una frase (también en listas y avisos), la frase termina con "consulta este artículo:" y el botón va debajo. Nada de "léase/véase el siguiente artículo" ni "haz clic en el siguiente enlace". Las tarjetas de las portadas de sección no se tocan.
-- Capturas: difuminar datos personales reales (nombres, teléfonos, correos) antes de publicarlas.
+- Capturas: difuminar datos personales reales (nombres, teléfonos, correos) antes de publicarlas. También el nombre de clubes reales (14 dic).
 - Comprobar la web publicada: si Claude no puede abrirla, no se queda esperando; avisa a Valeria y lo comprueba ella.
+- Artículos para el club "masticaditos" (14 dic, tras una reunión de alta de cuentas): un paso por pantalla, con su captura y qué poner en cada campo; nada de "puede solicitar datos como…".
 
 ## Pendiente
+- App Propia (14 dic): en una reunión con un club se vio que "Cómo crear una cuenta de desarrollador" de Apple y de Google Play no se entienden bien (capturas y explicaciones). Rehacerlos pantalla por pantalla, como "Cómo crear una cuenta de Apple". Falta que Valeria diga qué falló en la reunión, si tiene capturas reales de cada pantalla y si se repasan también Requisitos y D-U-N-S. Después, traducir App Propia: 8 artículos pendientes en inglés, italiano y francés (4 sin traducir y 4 desfasados).
 - Italiano y francés: si los programadores pueden, confirmar en el panel los términos pendientes (ver apartado de italiano y francés). Al cambiar un artículo en español, el resumen de Actions lista qué traducciones quedan desfasadas en cada idioma.
 - Inglés: revisar los nombres de botones con el Excel del panel en inglés (por ejemplo, "Save and Pay" en los artículos frente a "Save & Pay" en el panel).
 - Siguiente módulo a revisar (por decidir): Ventas, TPV, Academia, Jugadores…
 - Erratas en español: "Cómo recargar un bono desde el TPV" dice en la intro "venta con un producto abierto"; "Cómo modificar precio a una couta" solo tiene una nota interna; "Cómo hgacer un recuento de caja" en la pestaña de Cajas; el recuento dice "confirmar el cierre de caja".
-- Borrar las ramas `mejora-configuracion`, `mejora-codigos-promocionales`, `mejora-revision-completados`, `mejora-revision-final` (help-center), `mejora-listados`, `mejora-secciones-configuracion`, `mejora-cuotas-automaticas`, `mejora-capturas-cuotas`, `mejora-abrir-pista`, `mejora-capturas-acceso`, `mejora-cuatro-faciles`, `mejora-aviso-abrir-pista`, `mejora-anular-ficha` (help-center), `ingles`, `revision-completados-en`, `listados-en`, `mejora-secciones-configuracion` , `cuotas-en`, `capturas-cuotas-en` y `abrir-pista-en` y `capturas-acceso-en` y `cuatro-faciles-en` y `aviso-abrir-pista-en` y `anular-ficha-en` e `idiomas-it-fr` (web) en GitHub. De la copia anterior del documento: `mejora-cliente-responsable-dividir`, `mejora-claridad-cuotas`, `mejora-aviso-reservas` y `mejora-cerrar-fechas` en los dos repositorios. Del 9 dic: `mejora-imagen-mail` en los dos repositorios.
-- Comunicaciones: escribir "Cómo cancelar envíos" y "Cómo reenviar un mail" (faltan datos de Valeria).
+- Borrar las ramas `mejora-configuracion`, `mejora-codigos-promocionales`, `mejora-revision-completados`, `mejora-revision-final` (help-center), `mejora-listados`, `mejora-secciones-configuracion`, `mejora-cuotas-automaticas`, `mejora-capturas-cuotas`, `mejora-abrir-pista`, `mejora-capturas-acceso`, `mejora-cuatro-faciles`, `mejora-aviso-abrir-pista`, `mejora-anular-ficha` (help-center), `ingles`, `revision-completados-en`, `listados-en`, `mejora-secciones-configuracion` , `cuotas-en`, `capturas-cuotas-en` y `abrir-pista-en` y `capturas-acceso-en` y `cuatro-faciles-en` y `aviso-abrir-pista-en` y `anular-ficha-en` e `idiomas-it-fr` (web) en GitHub. De la copia anterior del documento: `mejora-cliente-responsable-dividir`, `mejora-claridad-cuotas`, `mejora-aviso-reservas` y `mejora-cerrar-fechas` en los dos repositorios. Del 9 dic: `mejora-imagen-mail` en los dos repositorios. Del 14 dic: `mejora-desactivar-usuario` (help-center).
+- Comunicaciones: escribir "Cómo cancelar envíos" (en curso en la hoja; faltan datos de Valeria).
 - Erratas en español: "Cómo crear categorias" (Actividades) no lleva tilde en el título.
 - Artículos vacíos por escribir con Valeria: Ventas › Pagos, Bonos y Deudas; Configuración › Campos personalizados y Registro.
 - Incompletos: Configuración › Zona de Jugadores (5 de 6 pestañas vacías: Principal, Detalles, Testimonios, Nuestro Equipo, Patrocinadores); pestaña "Ventas" vacía en las portadas de Academia y Preinscripciones; pestañas "Cuotas" y "Ventas" de crear actividad y crear preinscripción sin explicar.
-- Hoja de pendientes: actualizar los enlaces de los artículos unidos o nuevos (correo del club, reenviar factura) y quitar la fila repetida de "Cómo reenviar un mail".
 - Dominio propio (ayuda.taykus.com): registro DNS por quien gestione el dominio.
 - Unas 11 imágenes siguen alojadas en GitBook (pegadas como enlace); conviene resubirlas en GitBook.
 - "¿Te ha sido útil?" aún no guarda las respuestas.
