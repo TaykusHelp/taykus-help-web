@@ -14,51 +14,58 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <style>
 html,body{margin:0;height:100%;background:#001634;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff}
-#hub{position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff;opacity:0;transition:opacity .25s}
-#hub.listo{opacity:1}
-#carga{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center}
-#carga img{width:96px;height:96px;border-radius:22px}
-#carga p{margin:0;font-size:15px;color:#c9d6ea;max-width:300px;line-height:1.45}
-#abrir{display:none;background:#1a8cf0;color:#fff;border:0;border-radius:12px;padding:14px 22px;font-size:16px;font-weight:600;text-decoration:none}
-.oculto{display:none!important}
+main{min-height:100%;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:32px 24px;text-align:center}
+img{width:96px;height:96px;border-radius:22px}
+h1{margin:0;font-size:20px}
+p{margin:0;font-size:15px;color:#c9d6ea;max-width:320px;line-height:1.5}
+p b{color:#fff}
+.btn{display:inline-block;border:0;border-radius:12px;padding:14px 22px;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer;font-family:inherit}
+.prim{background:#1a8cf0;color:#fff}
+.sec{background:transparent;color:#c9d6ea;border:1px solid #33507a}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
-<div id="carga">
+<main>
   <img src="../icono-192.png" alt="">
-  <p id="msg">Abriendo TayHub…</p>
-  <a id="abrir" href="#">Abrir TayHub</a>
-</div>
-<iframe id="hub" title="TayHub" allow="clipboard-write; clipboard-read; camera; microphone; geolocation"></iframe>
+  <h1 id="tit">Abriendo TayHub…</h1>
+  <p id="msg" hidden></p>
+  <button id="instalar" class="btn prim" hidden>Instalar TayHub</button>
+  <a id="entrar" class="btn sec" href="#" hidden>Entrar sin instalar</a>
+</main>
 <script>
 // Dirección del Hub (la implementación del equipo, termina en /exec)
 const HUB = 'https://script.google.com/a/macros/taykus.com/s/AKfycbyBW4kAjyByvzOqBvguoTc0zzdoyR5UxRr_-BzezpyO0eiB-89TzGjgo7N0VnuytNRo/exec';
-const f = document.getElementById('hub'), carga = document.getElementById('carga');
-const msg = document.getElementById('msg'), abrir = document.getElementById('abrir');
-let ok = false;
-abrir.href = HUB;
-window.addEventListener('message', e => {
-  if (e.data === 'tayhub-ok' && /\.googleusercontent\.com$/.test(e.origin)) marcarOk();
-});
-function marcarOk() { ok = true; f.classList.add('listo'); carga.classList.add('oculto'); }
-// Si en un rato no ha cargado (por ejemplo, hay que iniciar sesión), se abre fuera
-setTimeout(() => {
-  if (ok) return;
-  msg.textContent = 'Si no se abre, entra con tu cuenta de Taykus desde aquí:';
-  abrir.style.display = 'inline-block';
-}, 12000);
-// En iPhone y iPad, Safari no deja iniciar sesión de Google dentro de otra página: se abre el Hub directamente
+const $ = id => document.getElementById(id);
 const IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const ANDROID = /Android/i.test(navigator.userAgent);
 const DESDE_ICONO = window.navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
-if (IOS && DESDE_ICONO) { ok = true; location.replace(HUB); }
-else if (IOS) {
-  // Abierto en el navegador: primero se añade a la pantalla de inicio desde esta página, para que coja el icono
-  ok = true;
-  msg.innerHTML = '<b style="color:#fff;font-size:17px">Instala TayHub en tu iPhone</b><br><br>Toca el botón <b>Compartir</b> (el cuadrado con la flecha) y elige <b>Añadir a pantalla de inicio</b>. Hazlo desde esta página, antes de entrar.';
-  abrir.textContent = 'Entrar sin instalar';
-  abrir.style.display = 'inline-block';
+$('entrar').href = HUB;
+
+if (DESDE_ICONO || (!IOS && !ANDROID)) {
+  // Abierta desde el icono (o desde el ordenador): directa al Hub
+  location.replace(HUB);
+} else {
+  // Abierta en el navegador del móvil: primero se instala desde esta página, para que coja el icono
+  $('tit').textContent = 'Instala TayHub en tu móvil';
+  $('msg').hidden = false;
+  $('entrar').hidden = false;
+  $('msg').innerHTML = IOS
+    ? 'Toca el botón <b>Compartir</b> (el cuadrado con la flecha) y elige <b>Añadir a pantalla de inicio</b>. Hazlo desde esta página, antes de entrar.'
+    : 'Toca los <b>tres puntos</b> de arriba a la derecha y elige <b>Instalar aplicación</b> o <b>Añadir a pantalla de inicio</b>.';
+  // En Android, Chrome puede ofrecer su botón de instalar directamente
+  let aviso = null;
+  window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault(); aviso = e; $('instalar').hidden = false;
+    $('msg').innerHTML = 'Pulsa <b>Instalar TayHub</b> y te quedará el icono en el móvil.';
+  });
+  $('instalar').onclick = async () => {
+    if (!aviso) return;
+    aviso.prompt(); await aviso.userChoice; aviso = null; $('instalar').hidden = true;
+    $('msg').innerHTML = 'Listo. Abre <b>TayHub</b> desde el icono de tu móvil.';
+  };
+  window.addEventListener('appinstalled', () => { $('instalar').hidden = true; $('msg').innerHTML = 'Listo. Abre <b>TayHub</b> desde el icono de tu móvil.'; });
 }
-else f.src = HUB;
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
 </body>

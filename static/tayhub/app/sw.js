@@ -1,5 +1,5 @@
 // TayHub: guarda solo la pantalla de carga; el Hub siempre se abre en línea
-const CACHE = 'tayhub-v5';
+const CACHE = 'tayhub-v6';
 const ARCHIVOS = ['./', './index.html', './manifest.webmanifest', '../icono-192.png', '../icono.svg'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
