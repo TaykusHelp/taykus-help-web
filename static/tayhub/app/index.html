@@ -2,13 +2,13 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TayHub</title>
-<meta name="theme-color" content="#001634">
+<meta name="theme-color" content="#ffffff">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="TayHub">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="../favicon-64.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -28,45 +28,137 @@ p b{color:#fff}
 <body>
 <main>
   <img src="../icono-192.png" alt="">
-  <h1 id="tit">Abriendo TayHub…</h1>
+  <h1 id="tit">Cargando TayHub…</h1>
   <p id="msg" hidden></p>
   <button id="instalar" class="btn prim" hidden>Instalar TayHub</button>
-  <a id="entrar" class="btn sec" href="#" hidden>Entrar sin instalar</a>
+  <a id="entrar" class="btn prim" href="#" hidden>Entrar con mi cuenta de Taykus</a>
+  <button id="seguir" class="btn sec" hidden>Usar sin instalar</button>
 </main>
 <script>
-// Dirección del Hub (la implementación del equipo, termina en /exec)
-const HUB = 'https://script.google.com/a/macros/taykus.com/s/AKfycbyBW4kAjyByvzOqBvguoTc0zzdoyR5UxRr_-BzezpyO0eiB-89TzGjgo7N0VnuytNRo/exec';
+// Todo va dentro de una función para no dejar nombres sueltos que choquen con los del Hub
+(() => {
+// Hub del equipo: solo se usa para entrar (comprueba la cuenta de Google y da la llave)
+const HUB_EQUIPO = 'https://script.google.com/a/macros/taykus.com/s/AKfycbyBW4kAjyByvzOqBvguoTc0zzdoyR5UxRr_-BzezpyO0eiB-89TzGjgo7N0VnuytNRo/exec';
+// Puerta pública del Hub: la app le habla aquí con la llave en cada petición
+const PUERTA = 'https://script.google.com/macros/s/AKfycbyA9r0-sKjvKEFtWdtzKFRF31YUOO2O_oR0ljNt9EWP7sxyZPKGc4mrq8sRpHEgDKZ3/exec';
+
 const $ = id => document.getElementById(id);
+const leer = k => { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } };
+const guardar = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
 const IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const ANDROID = /Android/i.test(navigator.userAgent);
 const DESDE_ICONO = window.navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
-$('entrar').href = HUB;
+$('entrar').href = HUB_EQUIPO + '?app=1';
 
-if (DESDE_ICONO || (!IOS && !ANDROID)) {
-  // Abierta desde el icono (o desde el ordenador): directa al Hub
-  location.replace(HUB);
-} else {
-  // Abierta en el navegador del móvil: primero se instala desde esta página, para que coja el icono
+// Puente: hace que la pantalla del Hub hable con la puerta en lugar de con google.script.run.
+// Se mete dentro de la pantalla del Hub, por eso no usa nada de fuera.
+function puente(PUERTA) {
+  const leer = k => { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } };
+  const guardar = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
+  let saliendo = false;
+  window.tayhubPedir = async function (fn, args, extra) {
+    let res;
+    try {
+      res = await fetch(PUERTA, {
+        method: 'POST', redirect: 'follow',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(Object.assign({ t: leer('tayhub_llave'), fn: fn, args: args || [] }, extra || {}))
+      });
+    } catch (e) { throw new Error('Connection failure: no hay conexión'); }
+    let j = null;
+    try { j = await res.json(); } catch (e) { throw new Error('Connection failure: respuesta no válida (HTTP ' + res.status + ')'); }
+    if (j.t) guardar('tayhub_llave', j.t);
+    if (!j.ok && j.auth) {
+      guardar('tayhub_llave', '');
+      if (!saliendo && window.tayhubSalir) { saliendo = true; window.tayhubSalir(j.e); }
+      throw new Error(j.e || 'Tienes que volver a entrar.');
+    }
+    if (!j.ok) throw new Error(j.e || 'Error del Hub');
+    return j.r;
+  };
+  const run = (ok, ko) => new Proxy({}, {
+    get(_, k) {
+      if (k === 'withSuccessHandler') return f => run(f, ko);
+      if (k === 'withFailureHandler') return f => run(ok, f);
+      if (k === 'withUserObject') return () => run(ok, ko);
+      return (...a) => { window.tayhubPedir(String(k), a).then(r => ok && ok(r), e => ko && ko(e)); };
+    }
+  });
+  window.google = { script: { run: run() } };
+  window.tayhubSalir = msg => { location.replace(location.pathname + '?salir=' + encodeURIComponent(msg || '')); };
+}
+
+function pantallaEntrar(aviso) {
+  $('tit').textContent = 'Entra en TayHub';
+  $('msg').hidden = false;
+  $('msg').innerHTML = (aviso ? '<b>' + aviso.replace(/[<>&]/g, '') + '</b><br><br>' : '') +
+    'Te llevaremos un momento a Google para comprobar tu cuenta de Taykus. Después toca <b>Volver a TayHub</b>.';
+  $('entrar').hidden = false;
+}
+
+function pantallaInstalar() {
   $('tit').textContent = 'Instala TayHub en tu móvil';
   $('msg').hidden = false;
-  $('entrar').hidden = false;
+  $('seguir').hidden = false;
   $('msg').innerHTML = IOS
-    ? 'Toca el botón <b>Compartir</b> (el cuadrado con la flecha) y elige <b>Añadir a pantalla de inicio</b>. Hazlo desde esta página, antes de entrar.'
-    : 'Toca los <b>tres puntos</b> de arriba a la derecha y elige <b>Instalar aplicación</b> o <b>Añadir a pantalla de inicio</b>.';
-  // En Android, Chrome puede ofrecer su botón de instalar directamente
+    ? 'Toca el botón <b>Compartir</b> (el cuadrado con la flecha) y elige <b>Añadir a pantalla de inicio</b>. Luego abre TayHub desde el icono.'
+    : 'Toca los <b>tres puntos</b> de arriba a la derecha y elige <b>Instalar aplicación</b> o <b>Añadir a pantalla de inicio</b>. Luego abre TayHub desde el icono.';
   let aviso = null;
   window.addEventListener('beforeinstallprompt', e => {
     e.preventDefault(); aviso = e; $('instalar').hidden = false;
-    $('msg').innerHTML = 'Pulsa <b>Instalar TayHub</b> y te quedará el icono en el móvil.';
+    $('msg').innerHTML = 'Pulsa <b>Instalar TayHub</b> y abre la app desde el icono de tu móvil.';
   });
-  $('instalar').onclick = async () => {
-    if (!aviso) return;
-    aviso.prompt(); await aviso.userChoice; aviso = null; $('instalar').hidden = true;
-    $('msg').innerHTML = 'Listo. Abre <b>TayHub</b> desde el icono de tu móvil.';
-  };
-  window.addEventListener('appinstalled', () => { $('instalar').hidden = true; $('msg').innerHTML = 'Listo. Abre <b>TayHub</b> desde el icono de tu móvil.'; });
+  $('instalar').onclick = async () => { if (!aviso) return; aviso.prompt(); await aviso.userChoice; aviso = null; $('instalar').hidden = true; };
+  $('seguir').onclick = () => { guardar('tayhub_sin_instalar', '1'); arrancar(); };
 }
+
+// Pinta la pantalla del Hub en esta página, con el puente dentro
+function mostrar(html) {
+  const cabeza = '<meta name="viewport" content="width=device-width, initial-scale=1">' +
+    '<meta name="theme-color" content="#ffffff"><meta name="apple-mobile-web-app-capable" content="yes">' +
+    '<meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="TayHub">' +
+    '<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="../favicon-64.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">' +
+    '<title>TayHub</title><script>(' + puente.toString() + ')(' + JSON.stringify(PUERTA) + ')<\/script>';
+  html = /<head[^>]*>/i.test(html) ? html.replace(/<head[^>]*>/i, m => m + cabeza) : cabeza + html;
+  document.open(); document.write(html); document.close();
+}
+
+async function arrancar() {
+  $('tit').textContent = 'Cargando TayHub…';
+  ['msg', 'entrar', 'instalar', 'seguir'].forEach(id => $(id).hidden = true);
+  if (!leer('tayhub_llave')) return pantallaEntrar('');
+  puente(PUERTA);
+  const guardada = leer('tayhub_pantalla'), huella = leer('tayhub_huella');
+  if (guardada && huella) {
+    // Abre al momento con la pantalla guardada y mira en segundo plano si hay una versión nueva
+    window.tayhubPedir('__pantalla', [], { huella: huella }).then(r => {
+      if (r && r.html) { guardar('tayhub_pantalla', r.html); guardar('tayhub_huella', r.huella); }
+    }).catch(() => {});
+    return mostrar(guardada);
+  }
+  try {
+    const r = await window.tayhubPedir('__pantalla', [], {});
+    if (r && r.html) { guardar('tayhub_pantalla', r.html); guardar('tayhub_huella', r.huella); mostrar(r.html); }
+  } catch (e) {
+    if (!leer('tayhub_llave')) return; // ya ha vuelto a la pantalla de entrar
+    $('tit').textContent = 'No se ha podido abrir TayHub';
+    $('msg').hidden = false; $('msg').textContent = String(e && e.message || e).replace(/^Connection failure: /, '') + '. Comprueba la conexión y vuelve a abrir la app.';
+  }
+}
+
+// La llave llega en la dirección al volver de Google (#t=...)
+const m = location.hash.match(/[#&]t=([^&]+)/);
+if (m) { guardar('tayhub_llave', decodeURIComponent(m[1])); history.replaceState(null, '', location.pathname); }
+const salir = new URLSearchParams(location.search).get('salir');
+if (salir !== null) { history.replaceState(null, '', location.pathname); }
+
+if (!IOS && !ANDROID && !DESDE_ICONO) location.replace(HUB_EQUIPO); // en el ordenador, el Hub de siempre
+else if (salir !== null) pantallaEntrar(salir);
+else if (!DESDE_ICONO && !leer('tayhub_sin_instalar') && !m) pantallaInstalar();
+else arrancar();
+
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+})();
 </script>
 </body>
 </html>
