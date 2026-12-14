@@ -1,7 +1,6 @@
 ---
-origen: ecb16a81979e
+origen: fa9612f71e44
 ---
-
 # How to change the resource of multiple bookings
 
 You can move many bookings from one court to another at once, for example for maintenance or because the club is reorganising. The change can apply to the whole multiple booking or only to certain dates.
@@ -17,15 +16,15 @@ Follow these steps:
 
     <figure><img src="../../../.gitbook/assets/image (112).png" alt=""><figcaption></figcaption></figure>
 * Find the multiple booking you want to change and click its **ID**.
-* You'll see the list of all the bookings that are part of it.
+*   The bookings that make it up are split into two tabs: **Upcoming** (the ones that haven't happened yet) and **Past** (the ones that already have). The number in brackets tells you how many there are in each.<br>
 
-<figure><img src="../../../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Select the bookings
 
-* **To change all the bookings:** click **ID** in the header to select them all.
+* **To change all the bookings:** click **ID** in the header to select them all. Only the bookings you can see in the open tab are selected: if the list shows 20, 20 are selected; if it shows 100, 100 are.
 * **To change only one date or period:** first filter by the **Start** column:
   * Click the three horizontal lines in the column.
   *   Choose **Greater than** to change the bookings from a certain date.

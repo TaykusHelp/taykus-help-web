@@ -1,7 +1,6 @@
 ---
-origen: 9beca80e9d96
+origen: 6625e673a01c
 ---
-
 # Annulation de réservations multiples (moins de 100 réservations)
 
 Depuis la liste des réservations multiples, vous pouvez annuler de nombreuses réservations en une fois, sans devoir le faire une par une. Chaque action permet d'annuler jusqu'à **100 réservations**.
@@ -26,8 +25,10 @@ Voici les étapes à suivre :
 ### Sélection des réservations
 
 * Trouvez dans la liste la réservation multiple que vous voulez annuler et cliquez sur son **ID**.
-* Vous verrez toutes les réservations qui en font partie.
-*   Cliquez sur **ID** dans l'en-tête pour toutes les sélectionner.
+*   Les réservations qui la composent sont réparties en deux onglets : **Prochaines** (celles qui ne sont pas encore arrivées) et **Passées** (celles qui sont déjà passées). Le nombre entre parenthèses indique combien il y en a dans chacun.<br>
+
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
+*   Cliquez sur **ID** dans l'en-tête pour toutes les sélectionner. Faites-le dans l'onglet **Prochaines**. Seules les réservations que vous voyez dans l'onglet ouvert sont sélectionnées : si la liste en affiche 20, 20 sont sélectionnées ; si elle en affiche 100, 100.
 
     <figure><img src="../../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}

@@ -1,7 +1,6 @@
 ---
-origen: 950752346c3c
+origen: 5361626f7de5
 ---
-
 # How to change the time or duration of multiple bookings
 
 You can change the start time or duration of many bookings at once, for example because the club's opening hours or court availability have changed. The change can apply to the whole multiple booking or only to a period.
@@ -17,15 +16,15 @@ Follow these steps:
 
     <figure><img src="../../../.gitbook/assets/image (112).png" alt=""><figcaption></figcaption></figure>
 * Find the multiple booking you want to change and click its **ID**.
-* You'll see the list of all the bookings that are part of it.
+*   The bookings that make it up are split into two tabs: **Upcoming** (the ones that haven't happened yet) and **Past** (the ones that already have). The number in brackets tells you how many there are in each.<br>
 
-<figure><img src="../../../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Select the bookings
 
-* **To change all the bookings:** click **ID** in the header to select them all.
+* **To change all the bookings:** click **ID** in the header to select them all. Only the bookings you can see in the open tab are selected: if the list shows 20, 20 are selected; if it shows 100, 100 are.
 * **To change only one date or period:** first filter by the **Start** column:
   * Click the three horizontal lines in the column.
   *   Choose **Greater than** to change the bookings from a certain date.

@@ -1,12 +1,9 @@
 ---
-origen: c44f12dde75c
+origen: a1a8318bbc38
 ---
-
 # Come vedere la cronologia di una prenotazione
 
-Nella cronologia di una prenotazione vedi tutto quello che è successo e chi l'ha fatto: chi l'ha creata, chi l'ha modificata, chi si è iscritto, chi è uscito o è stato rimosso e chi l'ha annullata.
-
-> I pagamenti della prenotazione non compaiono nella cronologia.
+Nella cronologia di una prenotazione vedi tutto quello che è successo e chi l'ha fatto: chi l'ha creata, chi l'ha modificata, chi si è iscritto, chi è uscito o è stato rimosso e chi l'ha annullata. Vedi anche tutti i pagamenti della prenotazione.
 
 Puoi arrivare alla cronologia dal calendario o dall'elenco delle prenotazioni.
 
@@ -30,9 +27,12 @@ Ecco i passaggi da seguire:
 {% step %}
 ### Vedere la cronologia
 
-*   Apri la scheda **Storia**.
+*   Apri la scheda **Storia**. In **Modifiche** vedi tutto quello che è successo alla prenotazione.
 
     <figure><img src="../../.gitbook/assets/reserva-historico.png" alt=""><figcaption></figcaption></figure>
+*   Clicca su **Pagamenti** per vedere i pagamenti della prenotazione. Di ogni pagamento vedi quando è stato fatto, chi l'ha incassato, l'importo, a chi è stato addebitato e per quale posto, il metodo di pagamento e da dove è stato fatto (per esempio, dal CRM).
+
+    <figure><img src="../../.gitbook/assets/reserva-historico-pagos.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -52,7 +52,7 @@ Questo modo funziona anche per le prenotazioni annullate, che non compaiono più
 ### Vedere la cronologia
 
 * Clicca sull'**Id** della prenotazione.
-* Apri la scheda **Storia**.
+* Apri la scheda **Storia**. In **Modifiche** vedi cosa è successo alla prenotazione e in **Pagamenti** i suoi pagamenti.
 {% endstep %}
 {% endstepper %}
 

@@ -1,12 +1,9 @@
 ---
-origen: c44f12dde75c
+origen: a1a8318bbc38
 ---
-
 # Comment voir l'historique d'une réservation
 
-L'historique d'une réservation montre tout ce qui s'est passé et qui l'a fait : qui l'a créée, qui l'a modifiée, qui s'est inscrit, qui est sorti ou a été retiré et qui l'a annulée.
-
-> Les paiements de la réservation n'apparaissent pas dans l'historique.
+L'historique d'une réservation montre tout ce qui s'est passé et qui l'a fait : qui l'a créée, qui l'a modifiée, qui s'est inscrit, qui est sorti ou a été retiré et qui l'a annulée. Vous voyez aussi tous les paiements de la réservation.
 
 Vous pouvez accéder à l'historique depuis le calendrier ou depuis la liste des réservations.
 
@@ -30,9 +27,12 @@ Voici les étapes à suivre :
 {% step %}
 ### Voir l'historique
 
-*   Ouvrez l'onglet **Histoire**.
+*   Ouvrez l'onglet **Histoire**. Dans **Modifications**, vous voyez tout ce qui s'est passé avec la réservation.
 
     <figure><img src="../../.gitbook/assets/reserva-historico.png" alt=""><figcaption></figcaption></figure>
+*   Cliquez sur **Paiements** pour voir les paiements de la réservation. Pour chaque paiement, vous voyez quand il a été fait, qui l'a encaissé, le montant, à qui il a été facturé et pour quelle place, le moyen de paiement et d'où il a été fait (par exemple, depuis le CRM).
+
+    <figure><img src="../../.gitbook/assets/reserva-historico-pagos.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -52,7 +52,7 @@ Cette méthode fonctionne aussi pour les réservations annulées, qui n'apparais
 ### Voir l'historique
 
 * Cliquez sur l'**ID** de la réservation.
-* Ouvrez l'onglet **Histoire**.
+* Ouvrez l'onglet **Histoire**. Dans **Modifications**, vous voyez ce qui s'est passé avec la réservation et dans **Paiements**, ses paiements.
 {% endstep %}
 {% endstepper %}
 

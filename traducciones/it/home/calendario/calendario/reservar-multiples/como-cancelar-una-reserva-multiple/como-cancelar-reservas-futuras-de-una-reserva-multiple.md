@@ -1,7 +1,6 @@
 ---
-origen: 148be67cfafe
+origen: 337f3c52c0db
 ---
-
 # Come annullare le prenotazioni future di una prenotazione multipla
 
 Se una prenotazione multipla è già iniziata, puoi annullare solo le prenotazioni ancora da giocare e mantenere quelle già passate. È utile quando un giocatore smette di venire, cambia una pianificazione fissa o il club deve liberare le prossime date senza toccare lo storico.
@@ -26,7 +25,9 @@ Ecco i passaggi da seguire:
 ### Filtrare le prenotazioni future
 
 * Trova nell'elenco la prenotazione multipla e clicca sul suo **Id**.
-* Vedrai tutte le prenotazioni che ne fanno parte.
+*   Le prenotazioni che la compongono sono divise in due schede: **Prossime** (quelle che non sono ancora arrivate) e **Passate** (quelle già passate). Il numero tra parentesi indica quante ce ne sono in ciascuna.<br>
+
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
 * Vai alla colonna della **data di inizio**.
 *   Seleziona **Superiore a** e inserisci la data da cui vuoi annullare.<br>
 
@@ -37,7 +38,7 @@ Ecco i passaggi da seguire:
 ### Selezione delle prenotazioni
 
 * Controlla che il filtro sia stato applicato correttamente.
-*   Clicca su **Id** nell'intestazione per selezionare tutte le prenotazioni filtrate.
+*   Clicca su **Id** nell'intestazione per selezionare tutte le prenotazioni filtrate. Fallo nella scheda **Prossime**. Vengono selezionate solo le prenotazioni che vedi nella scheda aperta: se l'elenco ne mostra 20, se ne selezionano 20; se ne mostra 100, 100.
 
     <figure><img src="../../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}

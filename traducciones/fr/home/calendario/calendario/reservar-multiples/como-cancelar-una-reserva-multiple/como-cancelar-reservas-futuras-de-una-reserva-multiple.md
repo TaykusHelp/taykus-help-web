@@ -1,7 +1,6 @@
 ---
-origen: 148be67cfafe
+origen: 337f3c52c0db
 ---
-
 # Comment annuler les réservations futures d'une réservation multiple
 
 Si une réservation multiple a déjà commencé, vous pouvez annuler seulement les réservations qui restent à jouer et garder celles qui sont passées. C'est utile quand un joueur arrête de venir, change un planning fixe ou quand le club doit libérer les prochaines dates sans toucher à l'historique.
@@ -26,7 +25,9 @@ Voici les étapes à suivre :
 ### Filtrer les réservations futures
 
 * Trouvez la réservation multiple dans la liste et cliquez sur son **ID**.
-* Vous verrez toutes les réservations qui en font partie.
+*   Les réservations qui la composent sont réparties en deux onglets : **Prochaines** (celles qui ne sont pas encore arrivées) et **Passées** (celles qui sont déjà passées). Le nombre entre parenthèses indique combien il y en a dans chacun.<br>
+
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
 * Allez dans la colonne de la **date de début**.
 *   Sélectionnez **Plus grand que** et saisissez la date à partir de laquelle vous voulez annuler.<br>
 
@@ -37,7 +38,7 @@ Voici les étapes à suivre :
 ### Sélection des réservations
 
 * Vérifiez que le filtre est bien appliqué.
-*   Cliquez sur **ID** dans l'en-tête pour sélectionner toutes les réservations filtrées.
+*   Cliquez sur **ID** dans l'en-tête pour sélectionner toutes les réservations filtrées. Faites-le dans l'onglet **Prochaines**. Seules les réservations que vous voyez dans l'onglet ouvert sont sélectionnées : si la liste en affiche 20, 20 sont sélectionnées ; si elle en affiche 100, 100.
 
     <figure><img src="../../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}

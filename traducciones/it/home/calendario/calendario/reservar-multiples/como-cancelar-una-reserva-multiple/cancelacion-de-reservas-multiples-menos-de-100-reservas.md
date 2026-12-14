@@ -1,7 +1,6 @@
 ---
-origen: 9beca80e9d96
+origen: 6625e673a01c
 ---
-
 # Annullamento di prenotazioni multiple (meno di 100 prenotazioni)
 
 Dall'elenco delle prenotazioni multiple puoi annullare molte prenotazioni in una volta, senza doverlo fare una per una. Ogni azione permette di annullare fino a **100 prenotazioni**.
@@ -26,8 +25,10 @@ Ecco i passaggi da seguire:
 ### Selezione delle prenotazioni
 
 * Trova nell'elenco la prenotazione multipla che vuoi annullare e clicca sul suo **Id**.
-* Vedrai tutte le prenotazioni che ne fanno parte.
-*   Clicca su **Id** nell'intestazione per selezionarle tutte.
+*   Le prenotazioni che la compongono sono divise in due schede: **Prossime** (quelle che non sono ancora arrivate) e **Passate** (quelle già passate). Il numero tra parentesi indica quante ce ne sono in ciascuna.<br>
+
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
+*   Clicca su **Id** nell'intestazione per selezionarle tutte. Fallo nella scheda **Prossime**. Vengono selezionate solo le prenotazioni che vedi nella scheda aperta: se l'elenco ne mostra 20, se ne selezionano 20; se ne mostra 100, 100.
 
     <figure><img src="../../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}

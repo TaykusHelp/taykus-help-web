@@ -1,7 +1,6 @@
 ---
-origen: 148be67cfafe
+origen: 337f3c52c0db
 ---
-
 # How to cancel future bookings in a multiple booking
 
 If a multiple booking has already started, you can cancel just the bookings still to be played and keep the ones that have already taken place. This is useful when a player stops coming, a regular schedule changes or the club needs to free up upcoming dates without touching the history.
@@ -26,7 +25,9 @@ Follow these steps:
 ### Filter the future bookings
 
 * Find the multiple booking in the list and click its **ID**.
-* You'll see all the bookings that are part of it.
+*   The bookings that make it up are split into two tabs: **Upcoming** (the ones that haven't happened yet) and **Past** (the ones that already have). The number in brackets tells you how many there are in each.<br>
+
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
 * Go to the **start date** column.
 *   Select **Greater than** and enter the date from which you want to cancel.<br>
 
@@ -37,7 +38,7 @@ Follow these steps:
 ### Select the bookings
 
 * Check that the filter has been applied correctly.
-*   Click **ID** in the header to select all the filtered bookings.
+*   Click **ID** in the header to select all the filtered bookings. Do it in the **Upcoming** tab. Only the bookings you can see in the open tab are selected: if the list shows 20, 20 are selected; if it shows 100, 100 are.
 
     <figure><img src="../../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}

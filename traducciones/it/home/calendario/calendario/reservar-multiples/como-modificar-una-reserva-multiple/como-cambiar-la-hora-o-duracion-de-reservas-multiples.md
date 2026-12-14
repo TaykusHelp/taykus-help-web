@@ -1,7 +1,6 @@
 ---
-origen: 950752346c3c
+origen: 5361626f7de5
 ---
-
 # Come cambiare l'ora o la durata delle prenotazioni multiple
 
 Puoi cambiare l'ora di inizio o la durata di molte prenotazioni in una volta, per esempio per un cambio di orari del club o di disponibilità dei campi. La modifica si può applicare a tutta la prenotazione multipla o solo a un periodo.
@@ -17,15 +16,15 @@ Ecco i passaggi da seguire:
 
     <figure><img src="../../../.gitbook/assets/image (112).png" alt=""><figcaption></figcaption></figure>
 * Trova la prenotazione multipla che vuoi modificare e clicca sul suo **Id**.
-* Vedrai l'elenco di tutte le prenotazioni che ne fanno parte.
+*   Le prenotazioni che la compongono sono divise in due schede: **Prossime** (quelle che non sono ancora arrivate) e **Passate** (quelle già passate). Il numero tra parentesi indica quante ce ne sono in ciascuna.<br>
 
-<figure><img src="../../../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Selezione delle prenotazioni
 
-* **Per cambiare tutte le prenotazioni:** clicca su **Id** nell'intestazione per selezionarle tutte.
+* **Per cambiare tutte le prenotazioni:** clicca su **Id** nell'intestazione per selezionarle tutte. Vengono selezionate solo le prenotazioni che vedi nella scheda aperta: se l'elenco ne mostra 20, se ne selezionano 20; se ne mostra 100, 100.
 * **Per cambiare solo una data o un periodo:** filtra prima per la colonna **Inizio**:
   * Clicca sulle tre linee orizzontali della colonna.
   *   Scegli **Superiore a** per cambiare le prenotazioni a partire da una data.

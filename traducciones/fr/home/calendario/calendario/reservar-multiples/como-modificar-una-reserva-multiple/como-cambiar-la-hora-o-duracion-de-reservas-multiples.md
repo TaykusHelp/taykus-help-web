@@ -1,7 +1,6 @@
 ---
-origen: 950752346c3c
+origen: 5361626f7de5
 ---
-
 # Comment changer l'heure ou la durée des réservations multiples
 
 Vous pouvez changer l'heure de début ou la durée de nombreuses réservations en une fois, par exemple à cause d'un changement d'horaires du club ou de disponibilité des terrains. Le changement peut s'appliquer à toute la réservation multiple ou seulement à une période.
@@ -17,15 +16,15 @@ Voici les étapes à suivre :
 
     <figure><img src="../../../.gitbook/assets/image (112).png" alt=""><figcaption></figcaption></figure>
 * Trouvez la réservation multiple que vous voulez modifier et cliquez sur son **ID**.
-* Vous verrez la liste de toutes les réservations qui en font partie.
+*   Les réservations qui la composent sont réparties en deux onglets : **Prochaines** (celles qui ne sont pas encore arrivées) et **Passées** (celles qui sont déjà passées). Le nombre entre parenthèses indique combien il y en a dans chacun.<br>
 
-<figure><img src="../../../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Sélection des réservations
 
-* **Pour changer toutes les réservations :** cliquez sur **ID** dans l'en-tête pour toutes les sélectionner.
+* **Pour changer toutes les réservations :** cliquez sur **ID** dans l'en-tête pour toutes les sélectionner. Seules les réservations que vous voyez dans l'onglet ouvert sont sélectionnées : si la liste en affiche 20, 20 sont sélectionnées ; si elle en affiche 100, 100.
 * **Pour changer seulement une date ou une période :** filtrez d'abord par la colonne **Début** :
   * Cliquez sur les trois lignes horizontales de la colonne.
   *   Choisissez **Plus grand que** pour changer les réservations à partir d'une date.

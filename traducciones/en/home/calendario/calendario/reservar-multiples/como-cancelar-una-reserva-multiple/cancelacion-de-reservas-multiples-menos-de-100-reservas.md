@@ -1,7 +1,6 @@
 ---
-origen: 9beca80e9d96
+origen: 6625e673a01c
 ---
-
 # Cancelling multiple bookings (fewer than 100 bookings)
 
 From the list of multiple bookings you can cancel many bookings at once, without having to do it one by one. Each action lets you cancel up to **100 bookings**.
@@ -26,8 +25,10 @@ Follow these steps:
 ### Select the bookings
 
 * Find the multiple booking you want to cancel in the list and click its **ID**.
-* You'll see all the bookings that are part of it.
-*   Click **ID** in the header to select them all.
+*   The bookings that make it up are split into two tabs: **Upcoming** (the ones that haven't happened yet) and **Past** (the ones that already have). The number in brackets tells you how many there are in each.<br>
+
+    <figure><img src="../../../.gitbook/assets/multiples-proximas-pasadas.png" alt=""><figcaption></figcaption></figure>
+*   Click **ID** in the header to select them all. Do it in the **Upcoming** tab. Only the bookings you can see in the open tab are selected: if the list shows 20, 20 are selected; if it shows 100, 100 are.
 
     <figure><img src="../../../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
