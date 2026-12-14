@@ -1,13 +1,9 @@
 ---
-origen: 6625e673a01c
+origen: 562c7139bed9
 ---
 # Annullamento di prenotazioni multiple (meno di 100 prenotazioni)
 
 Dall'elenco delle prenotazioni multiple puoi annullare molte prenotazioni in una volta, senza doverlo fare una per una. Ogni azione permette di annullare fino a **100 prenotazioni**.
-
-### Video esplicativo
-
-{% embed url="https://youtu.be/dfZGPsTuPnk" %}
 
 Ecco i passaggi da seguire:
 

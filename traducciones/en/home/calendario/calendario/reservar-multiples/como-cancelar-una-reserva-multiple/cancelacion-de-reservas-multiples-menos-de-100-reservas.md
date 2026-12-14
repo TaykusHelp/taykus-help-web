@@ -1,13 +1,9 @@
 ---
-origen: 6625e673a01c
+origen: 562c7139bed9
 ---
 # Cancelling multiple bookings (fewer than 100 bookings)
 
 From the list of multiple bookings you can cancel many bookings at once, without having to do it one by one. Each action lets you cancel up to **100 bookings**.
-
-### Explainer video
-
-{% embed url="https://youtu.be/dfZGPsTuPnk" %}
 
 Follow these steps:
 

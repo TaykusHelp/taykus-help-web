@@ -1,13 +1,9 @@
 ---
-origen: 337f3c52c0db
+origen: d353dd7875ce
 ---
 # Come annullare le prenotazioni future di una prenotazione multipla
 
 Se una prenotazione multipla è già iniziata, puoi annullare solo le prenotazioni ancora da giocare e mantenere quelle già passate. È utile quando un giocatore smette di venire, cambia una pianificazione fissa o il club deve liberare le prossime date senza toccare lo storico.
-
-### Video esplicativo
-
-{% embed url="https://youtu.be/ehAQhAR0FKU" %}
 
 Ecco i passaggi da seguire:
 

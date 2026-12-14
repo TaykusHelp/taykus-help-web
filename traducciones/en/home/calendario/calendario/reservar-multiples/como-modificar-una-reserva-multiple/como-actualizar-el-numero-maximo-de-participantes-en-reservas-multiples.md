@@ -1,13 +1,9 @@
 ---
-origen: ce027cd800cd
+origen: 8456cad08779
 ---
 # How to update the maximum number of participants in multiple bookings
 
 You can change the maximum number of participants for many bookings at once, for example if an activity's capacity or the way places are organised changes. The change can apply to the whole multiple booking or only to certain dates.
-
-### Explainer video
-
-{% embed url="https://youtu.be/zbh5PRkP59k" %}
 
 Follow these steps:
 

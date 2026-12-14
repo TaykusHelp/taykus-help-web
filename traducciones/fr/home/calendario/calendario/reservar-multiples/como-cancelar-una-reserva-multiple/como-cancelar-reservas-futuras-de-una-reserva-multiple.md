@@ -1,13 +1,9 @@
 ---
-origen: 337f3c52c0db
+origen: d353dd7875ce
 ---
 # Comment annuler les réservations futures d'une réservation multiple
 
 Si une réservation multiple a déjà commencé, vous pouvez annuler seulement les réservations qui restent à jouer et garder celles qui sont passées. C'est utile quand un joueur arrête de venir, change un planning fixe ou quand le club doit libérer les prochaines dates sans toucher à l'historique.
-
-### Vidéo explicative
-
-{% embed url="https://youtu.be/ehAQhAR0FKU" %}
 
 Voici les étapes à suivre :
 

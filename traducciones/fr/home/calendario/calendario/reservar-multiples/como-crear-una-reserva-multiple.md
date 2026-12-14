@@ -1,16 +1,11 @@
 ---
-origen: 0e3a84b223c3
+origen: bfc15408ac73
 ---
-
 # Comment créer une réservation multiple
 
 La **réservation multiple** crée plusieurs réservations à la fois. Elle est très utile quand un joueur veut un terrain fixe pendant une période (par exemple, tous les mardis) ou quand le club doit bloquer plusieurs terrains pour des tournois, des cours ou des événements.
 
 Dans une même réservation multiple, vous pouvez choisir plusieurs **ressources**, **dates**, **jours** et **horaires**.
-
-### Vidéo explicative
-
-{% embed url="https://youtu.be/Wf7-vtLXeM0" %}
 
 Voici les étapes à suivre :
 

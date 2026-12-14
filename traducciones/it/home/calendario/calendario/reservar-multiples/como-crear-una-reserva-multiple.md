@@ -1,16 +1,11 @@
 ---
-origen: 0e3a84b223c3
+origen: bfc15408ac73
 ---
-
 # Come creare una prenotazione multipla
 
 La **prenotazione multipla** crea più prenotazioni contemporaneamente. È molto utile quando un giocatore vuole un campo fisso per un periodo (per esempio, tutti i martedì) o quando il club deve bloccare più campi per tornei, lezioni o eventi.
 
 In una stessa prenotazione multipla puoi scegliere più **risorse**, **date**, **giorni** e **orari**.
-
-### Video esplicativo
-
-{% embed url="https://youtu.be/Wf7-vtLXeM0" %}
 
 Ecco i passaggi da seguire:
 

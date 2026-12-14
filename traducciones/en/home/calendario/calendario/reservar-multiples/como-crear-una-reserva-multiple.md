@@ -1,16 +1,11 @@
 ---
-origen: 0e3a84b223c3
+origen: bfc15408ac73
 ---
-
 # How to create a multiple booking
 
 A **multiple booking** creates several bookings at once. It's very useful when a player wants a regular court for a period (for example, every Tuesday) or when the club needs to block several courts for tournaments, classes or events.
 
 In a single multiple booking you can choose several **resources**, **dates**, **days** and **times**.
-
-### Explainer video
-
-{% embed url="https://youtu.be/Wf7-vtLXeM0" %}
 
 Follow these steps:
 

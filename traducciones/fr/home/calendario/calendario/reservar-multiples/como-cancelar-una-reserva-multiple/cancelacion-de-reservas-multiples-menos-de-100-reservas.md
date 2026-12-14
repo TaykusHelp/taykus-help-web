@@ -1,13 +1,9 @@
 ---
-origen: 6625e673a01c
+origen: 562c7139bed9
 ---
 # Annulation de réservations multiples (moins de 100 réservations)
 
 Depuis la liste des réservations multiples, vous pouvez annuler de nombreuses réservations en une fois, sans devoir le faire une par une. Chaque action permet d'annuler jusqu'à **100 réservations**.
-
-### Vidéo explicative
-
-{% embed url="https://youtu.be/dfZGPsTuPnk" %}
 
 Voici les étapes à suivre :
 

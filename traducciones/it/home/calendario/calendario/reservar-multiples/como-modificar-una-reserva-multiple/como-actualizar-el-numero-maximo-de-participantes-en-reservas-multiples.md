@@ -1,13 +1,9 @@
 ---
-origen: ce027cd800cd
+origen: 8456cad08779
 ---
 # Come aggiornare il numero massimo di partecipanti nelle prenotazioni multiple
 
 Puoi cambiare il numero massimo di partecipanti di molte prenotazioni in una volta, per esempio se cambia la capienza di un'attività o l'organizzazione dei posti. La modifica si può applicare a tutta la prenotazione multipla o solo ad alcune date.
-
-### Video esplicativo
-
-{% embed url="https://youtu.be/zbh5PRkP59k" %}
 
 Ecco i passaggi da seguire:
 

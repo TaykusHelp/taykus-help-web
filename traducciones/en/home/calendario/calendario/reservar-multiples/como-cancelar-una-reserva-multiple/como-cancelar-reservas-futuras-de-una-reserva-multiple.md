@@ -1,13 +1,9 @@
 ---
-origen: 337f3c52c0db
+origen: d353dd7875ce
 ---
 # How to cancel future bookings in a multiple booking
 
 If a multiple booking has already started, you can cancel just the bookings still to be played and keep the ones that have already taken place. This is useful when a player stops coming, a regular schedule changes or the club needs to free up upcoming dates without touching the history.
-
-### Explainer video
-
-{% embed url="https://youtu.be/ehAQhAR0FKU" %}
 
 Follow these steps:
 

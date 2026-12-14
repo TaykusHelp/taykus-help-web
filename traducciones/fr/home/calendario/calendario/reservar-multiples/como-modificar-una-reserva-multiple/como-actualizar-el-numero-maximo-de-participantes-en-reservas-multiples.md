@@ -1,13 +1,9 @@
 ---
-origen: ce027cd800cd
+origen: 8456cad08779
 ---
 # Comment mettre à jour le nombre maximum de participants des réservations multiples
 
 Vous pouvez changer le nombre maximum de participants de nombreuses réservations en une fois, par exemple si la capacité d'une activité ou l'organisation des places change. Le changement peut s'appliquer à toute la réservation multiple ou seulement à certaines dates.
-
-### Vidéo explicative
-
-{% embed url="https://youtu.be/zbh5PRkP59k" %}
 
 Voici les étapes à suivre :
 
