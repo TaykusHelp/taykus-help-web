@@ -47,7 +47,10 @@ setTimeout(() => {
   msg.textContent = 'Si no se abre, entra con tu cuenta de Taykus desde aquí:';
   abrir.style.display = 'inline-block';
 }, 12000);
-f.src = HUB;
+// En iPhone y iPad, Safari no deja iniciar sesión de Google dentro de otra página: se abre el Hub directamente
+const IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+if (IOS) { ok = true; location.replace(HUB); }
+else f.src = HUB;
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
 </body>
