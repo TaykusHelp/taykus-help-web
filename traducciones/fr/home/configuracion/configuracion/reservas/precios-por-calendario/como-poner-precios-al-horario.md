@@ -1,8 +1,8 @@
 ---
 icon: display-chart-up-circle-dollar
-origen: d2d1d0d733e4
+origen: 1cc05b048ed6
 ---
-# Comment mettre des prix sur l'horaire
+# Comment créer et programmer un calendrier de prix
 
 Dans **Tarifs par calendrier**, on décide du prix de chaque réservation selon le jour et l'heure. Par exemple, vous pouvez facturer différemment en heure de pointe et en heure creuse. Chaque tranche utilise un produit de type **Service**, qui fixe le prix.
 

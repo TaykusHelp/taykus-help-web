@@ -1,8 +1,8 @@
 ---
 icon: display-chart-up-circle-dollar
-origen: d2d1d0d733e4
+origen: 1cc05b048ed6
 ---
-# Come assegnare i prezzi all'orario
+# Come creare e programmare un calendario prezzi
 
 In **Tariffe per calendario** si decide quale prezzo ha ogni prenotazione in base al giorno e all'ora. Per esempio, puoi far pagare diversamente nell'ora di punta e nell'ora di bassa affluenza. Ogni fascia usa un prodotto di tipo **Service**, che è quello che stabilisce il prezzo.
 
