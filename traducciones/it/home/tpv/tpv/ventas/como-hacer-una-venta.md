@@ -1,10 +1,9 @@
 ---
-origen: d2b06205f692
+origen: 83e49ec8a06e
 ---
-
 # Come fare una vendita
 
-Il POS permette di registrare vendite di prodotti e servizi in modo rapido e sicuro, garantendo che tutti i movimenti compaiano correttamente in cassa. Anche se la procedura è semplice, è importante seguire i passaggi giusti per evitare errori negli incassi o differenze di cassa.
+Il POS permette di registrare vendite di prodotti in modo rapido e sicuro, garantendo che tutti i movimenti compaiano correttamente in cassa. Anche se la procedura è semplice, è importante seguire i passaggi giusti per evitare errori negli incassi o differenze di cassa.
 
 In questo articolo spieghiamo come fare una vendita dal POS passo dopo passo.
 

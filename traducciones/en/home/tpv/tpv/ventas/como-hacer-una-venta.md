@@ -1,10 +1,9 @@
 ---
-origen: d2b06205f692
+origen: 83e49ec8a06e
 ---
-
 # How to make a sale
 
-The POS lets you record sales of products and services quickly and securely, making sure every transaction is correctly reflected in the cash register. Although the process is simple, it's important to follow the right steps to avoid payment errors or discrepancies.
+The POS lets you record sales of products quickly and securely, making sure every transaction is correctly reflected in the cash register. Although the process is simple, it's important to follow the right steps to avoid payment errors or discrepancies.
 
 In this article we explain how to make a sale from the POS step by step.
 

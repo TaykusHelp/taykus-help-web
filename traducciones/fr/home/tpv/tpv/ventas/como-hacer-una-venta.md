@@ -1,10 +1,9 @@
 ---
-origen: d2b06205f692
+origen: 83e49ec8a06e
 ---
-
 # Comment faire une vente
 
-Le point de vente permet d'enregistrer des ventes de produits et de services de façon rapide et sûre, en garantissant que tous les mouvements apparaissent correctement en caisse. Même si la procédure est simple, il est important de suivre les bonnes étapes pour éviter les erreurs d'encaissement ou les écarts de caisse.
+Le point de vente permet d'enregistrer des ventes de produits de façon rapide et sûre, en garantissant que tous les mouvements apparaissent correctement en caisse. Même si la procédure est simple, il est important de suivre les bonnes étapes pour éviter les erreurs d'encaissement ou les écarts de caisse.
 
 Dans cet article, nous expliquons comment faire une vente depuis le point de vente étape par étape.
 
