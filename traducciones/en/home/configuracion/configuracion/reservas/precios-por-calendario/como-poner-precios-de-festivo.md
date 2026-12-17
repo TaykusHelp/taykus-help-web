@@ -1,6 +1,6 @@
 ---
 icon: party-horn
-origen: 9afd5524f590
+origen: b13291eecc06
 ---
 # How to set holiday prices
 
@@ -42,7 +42,7 @@ Follow these steps:
     * Don't fill in anything else and click **Save**.
 *   Add the time slots with the holiday prices to this calendar. It works the same as in any price calendar: follow the **Add the price time slots** step in this article:
 
-    <a href="como-poner-precios-al-horario.md" class="button primary">How to create and schedule a price calendar</a>
+    <a href="como-poner-precios-al-horario.md" class="button primary">How to create a price calendar</a>
 {% endstep %}
 
 {% step %}

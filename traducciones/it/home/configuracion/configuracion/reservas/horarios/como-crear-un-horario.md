@@ -1,6 +1,6 @@
 ---
 icon: clock-three
-origen: 591094a564be
+origen: 94f7aa8073a7
 ---
 # Come creare un orario
 
@@ -85,5 +85,5 @@ Qui configurerai due cose:
 * **Il campo non compare nel calendario:** verifica che sia stato aggiunto in **Orari di apertura** (passaggio 4). Creare l'orario senza aggiungere il campo non basta.
 * **Ho ampliato l'orario e non mi lascia prenotare nelle nuove ore:** amplia anche la fascia nelle tariffe per calendario. L'orario e i prezzi devono coprire le stesse ore. Per farlo, consulta questo articolo:
 
-  <a href="../precios-por-calendario/como-poner-precios-al-horario.md" class="button primary">Come creare e programmare un calendario prezzi</a>
+  <a href="../precios-por-calendario/como-poner-precios-al-horario.md" class="button primary">Come creare un calendario prezzi</a>
 * **Non mi lascia salvare la durata:** la durata minima e quella massima devono essere multipli dell'intervallo. Con un intervallo di 30 minuti puoi mettere 60 o 90, ma non 45.

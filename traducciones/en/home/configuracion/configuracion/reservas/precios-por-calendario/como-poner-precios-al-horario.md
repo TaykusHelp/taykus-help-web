@@ -1,8 +1,8 @@
 ---
 icon: display-chart-up-circle-dollar
-origen: 1cc05b048ed6
+origen: 9b2fa45bd9e3
 ---
-# How to create and schedule a price calendar
+# How to create a price calendar
 
 In **Calendar prices** you decide the price of each booking according to the day and time. For example, you can charge differently at peak and off-peak times. Each time slot uses a **Service** product, which sets the price.
 

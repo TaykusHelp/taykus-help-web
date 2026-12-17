@@ -1,6 +1,6 @@
 ---
 icon: clock-three
-origen: 591094a564be
+origen: 94f7aa8073a7
 ---
 # Comment créer un horaire
 
@@ -85,5 +85,5 @@ Vous allez y configurer deux choses :
 * **Le terrain n'apparaît pas dans le calendrier :** vérifiez qu'il a bien été ajouté dans **Heures d'ouverture** (étape 4). Créer l'horaire sans ajouter le terrain ne suffit pas.
 * **J'ai élargi l'horaire et je ne peux pas réserver sur les nouvelles heures :** élargissez aussi la tranche dans les tarifs par calendrier. L'horaire et les prix doivent couvrir les mêmes heures. Pour cela, consultez cet article :
 
-  <a href="../precios-por-calendario/como-poner-precios-al-horario.md" class="button primary">Comment créer et programmer un calendrier de prix</a>
+  <a href="../precios-por-calendario/como-poner-precios-al-horario.md" class="button primary">Comment créer un calendrier de prix</a>
 * **Je ne peux pas enregistrer la durée :** les durées minimale et maximale doivent être des multiples de l'intervalle. Avec un intervalle de 30 minutes, vous pouvez mettre 60 ou 90, mais pas 45.
