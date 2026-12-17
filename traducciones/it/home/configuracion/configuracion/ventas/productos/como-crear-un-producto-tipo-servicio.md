@@ -1,10 +1,11 @@
 ---
-origen: 1bfdccc7aec0
+origen: 056d4b838323
 ---
-
 # Come creare un prodotto di tipo Service
 
 I prodotti di tipo **Service** sono quelli che hanno una durata, come una prenotazione di padel, una lezione o una sessione. Nella loro scheda si definisce quanto durano, quanto costano e come si vendono, e il sistema li usa per calcolare la disponibilità e il prezzo delle prenotazioni.
+
+> **Importante:** i servizi sono per i campi. Non compaiono nel POS.
 
 Ecco i passaggi da seguire:
 
@@ -22,14 +23,14 @@ Ecco i passaggi da seguire:
 * Clicca su :heavy\_plus\_sign:.
 * Si apre la scheda del prodotto:
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (53).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/producto-servicio-ficha.png" alt=""><figcaption></figcaption></figure></div>
 {% endstep %}
 
 {% step %}
 ### Compilare i dati
 
 * **Nome:** nome descrittivo del servizio.
-* **Logo:** facoltativo. Aiuta a riconoscere il prodotto nel POS.
+* **Logo:** facoltativo.
 * **Categoria:** è impostata su **Article** di default. Cambiala in **Service**.
 * **Tipo di prodotto:** scegli uno dei tipi di prodotto che hai già creato.
 * **Prezzo lordo:** prezzo di vendita al pubblico.
@@ -38,7 +39,6 @@ Ecco i passaggi da seguire:
 * **Punti fedeltà:** importo che viene ricaricato nel buono di denaro del cliente per ogni unità acquistata, nell'unità minima della tua valuta (in euro, centesimi). Per esempio, se scrivi 2, il cliente riceve 2 centesimi per ogni unità acquistata.
 * **Può essere un extra:** selezionala per poter aggiungere questo servizio come supplemento.
 * **Vendita online:** selezionala se si può acquistare online.
-* **Vendita nel POS:** selezionala per poterlo incassare dalla cassa.
 
 > Nei menu a tendina compaiono solo cinque opzioni. Se non vedi quella che cerchi, inizia a scriverne il nome.
 {% endstep %}

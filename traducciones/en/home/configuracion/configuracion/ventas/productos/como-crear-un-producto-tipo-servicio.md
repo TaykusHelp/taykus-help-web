@@ -1,10 +1,11 @@
 ---
-origen: 1bfdccc7aec0
+origen: 056d4b838323
 ---
-
 # How to create a Service product
 
 **Service** products have a duration, such as a padel booking, a class or a session. Their form sets how long they last, how much they cost and how they're sold, and the system uses them to work out booking availability and prices.
+
+> **Important:** services are for courts. They don't appear in the POS.
 
 Follow these steps:
 
@@ -22,14 +23,14 @@ Follow these steps:
 * Click :heavy\_plus\_sign:.
 * The product form opens:
 
-<div align="left"><figure><img src="../../../.gitbook/assets/image (53).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../../.gitbook/assets/producto-servicio-ficha.png" alt=""><figcaption></figcaption></figure></div>
 {% endstep %}
 
 {% step %}
 ### Fill in the details
 
 * **Name:** a descriptive name for the service.
-* **Logo:** optional. Helps you recognise the product in the POS.
+* **Logo:** optional.
 * **Category:** set to **Item** by default. Change it to **Service**.
 * **Product type:** choose one of the product types you've already created.
 * **Gross price:** retail price.
@@ -38,7 +39,6 @@ Follow these steps:
 * **Loyalty points:** amount loaded onto the customer's wallet voucher for each unit bought, in the smallest unit of your currency (for euros, cents). For example, if you enter 2, the customer gets 2 cents for each unit they buy.
 * **Can be an extra:** tick it so you can add this service as a supplement.
 * **Online sale:** tick it if it can be bought online.
-* **POS sale:** tick it so you can charge for it at the till.
 
 > The drop-downs only show five options. If you can't see the one you want, start typing its name.
 {% endstep %}
