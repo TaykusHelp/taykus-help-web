@@ -87,6 +87,7 @@ home/configuracion/configuracion/reservas/horarios/como-editar-un-horario-por-ho
 home/configuracion/configuracion/reservas/horarios/como-poner-horario-de-festivo.md: Comment définir l'horaire des jours fériés
 home/configuracion/configuracion/reservas/precios-por-calendario/README.md: Tarifs par calendrier
 home/configuracion/configuracion/reservas/precios-por-calendario/como-modificar-los-precios.md: Comment modifier les prix
+home/configuracion/configuracion/reservas/precios-por-calendario/como-programar-precios-a-partir-de-una-fecha.md: Comment programmer des prix à partir d'une date
 home/configuracion/configuracion/reservas/precios-por-calendario/como-poner-precios-al-horario.md: Comment créer un calendrier de prix
 home/configuracion/configuracion/reservas/precios-por-calendario/como-poner-precios-de-festivo.md: Comment définir les prix des jours fériés
 home/configuracion/configuracion/reservas/razones-de-cancelaciones/README.md: Raisons de l'annulation

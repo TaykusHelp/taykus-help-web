@@ -1,6 +1,6 @@
 ---
 icon: money-check-dollar-pen
-origen: f11565308974
+origen: 305c4b65b3df
 ---
 # Comment modifier les prix
 
@@ -13,6 +13,10 @@ Les prix des réservations dépendent des tranches configurées dans **Tarifs pa
 > **Avant de commencer :** le nouveau prix doit exister comme produit de type Service. Si vous ne l'avez pas encore créé, consultez :
 >
 > <a href="../../ventas/productos/como-crear-un-producto-tipo-servicio.md" class="button primary" data-icon="box">Comment créer un produit de type Service</a>
+
+> **Important :** le changement s'applique tout de suite. Si vous voulez que les nouveaux prix commencent à une date précise, consultez cet article :
+>
+> <a href="como-programar-precios-a-partir-de-una-fecha.md" class="button primary">Comment programmer des prix à partir d'une date</a>
 
 Voici les étapes à suivre :
 

@@ -1,6 +1,6 @@
 ---
 icon: display-chart-up-circle-dollar
-origen: 9b2fa45bd9e3
+origen: 207ffd0e4c7a
 ---
 # Come creare un calendario prezzi
 
@@ -72,3 +72,7 @@ All'interno dello stesso giorno puoi avere più fasce con prezzi diversi (per es
 * **La prenotazione risulta a 0 €:** controlla che il campo sia aggiunto nella fascia, che la fascia copra l'ora della prenotazione e, se termina alle 00:00 o più tardi, che sia selezionato **End is next day**.
 * **Ho ampliato l'orario di apertura e non mi lascia prenotare nelle nuove ore:** amplia anche qui la fascia di prezzo. L'orario e i prezzi devono coprire le stesse ore.
 * **Un festivo fa pagare il prezzo normale:** controlla che il calendario dei prezzi dei festivi abbia una priorità più alta di quello dei giorni feriali.
+
+Se vuoi che dei prezzi nuovi inizino ad applicarsi in una data precisa, consulta questo articolo:
+
+<a href="como-programar-precios-a-partir-de-una-fecha.md" class="button primary">Come programmare i prezzi a partire da una data</a>

@@ -1,6 +1,6 @@
 ---
 icon: display-chart-up-circle-dollar
-origen: 9b2fa45bd9e3
+origen: 207ffd0e4c7a
 ---
 # How to create a price calendar
 
@@ -72,3 +72,7 @@ Within the same day you can have several time slots with different prices (for e
 * **The booking comes out at €0:** check that the court has been added to the time slot, that the slot covers the booking time and, if it ends at 00:00 or later, that **Ends the next day** is ticked.
 * **I've extended the opening hours and it won't let me book the new hours:** also extend the price time slot here. The schedule and the prices must cover the same hours.
 * **A public holiday is charged at the normal price:** check that the holiday price calendar has a higher priority than the weekday one.
+
+If you want new prices to start being charged on a specific date, see this article:
+
+<a href="como-programar-precios-a-partir-de-una-fecha.md" class="button primary">How to schedule prices from a date</a>

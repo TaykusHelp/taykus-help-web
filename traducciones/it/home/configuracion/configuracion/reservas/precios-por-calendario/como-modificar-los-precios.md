@@ -1,6 +1,6 @@
 ---
 icon: money-check-dollar-pen
-origen: f11565308974
+origen: 305c4b65b3df
 ---
 # Come modificare i prezzi
 
@@ -13,6 +13,10 @@ I prezzi delle prenotazioni dipendono dalle fasce configurate in **Tariffe per c
 > **Prima di iniziare:** il nuovo prezzo deve esistere come prodotto di tipo Service. Se non l'hai ancora creato, consulta:
 >
 > <a href="../../ventas/productos/como-crear-un-producto-tipo-servicio.md" class="button primary" data-icon="box">Come creare un prodotto di tipo Service</a>
+
+> **Importante:** il cambio si applica da subito. Se vuoi che i prezzi nuovi inizino in una data precisa, consulta questo articolo:
+>
+> <a href="como-programar-precios-a-partir-de-una-fecha.md" class="button primary">Come programmare i prezzi a partire da una data</a>
 
 Ecco i passaggi da seguire:
 

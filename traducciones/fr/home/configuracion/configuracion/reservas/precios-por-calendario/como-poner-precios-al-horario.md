@@ -1,6 +1,6 @@
 ---
 icon: display-chart-up-circle-dollar
-origen: 9b2fa45bd9e3
+origen: 207ffd0e4c7a
 ---
 # Comment créer un calendrier de prix
 
@@ -72,3 +72,7 @@ Dans une même journée, vous pouvez avoir plusieurs tranches à des prix diffé
 * **La réservation est à 0 € :** vérifiez que le terrain est ajouté à la tranche, que la tranche couvre l'heure de la réservation et, si elle se termine à 00:00 ou plus tard, que **End is next day** est coché.
 * **J'ai élargi l'horaire d'ouverture et je ne peux pas réserver sur les nouvelles heures :** élargissez aussi ici la tranche de prix. L'horaire et les prix doivent couvrir les mêmes heures.
 * **Un jour férié est facturé au prix normal :** vérifiez que le calendrier de prix des jours fériés a une priorité plus élevée que celui de la semaine.
+
+Si vous voulez que de nouveaux prix commencent à être facturés à une date précise, consultez cet article :
+
+<a href="como-programar-precios-a-partir-de-una-fecha.md" class="button primary">Comment programmer des prix à partir d'une date</a>

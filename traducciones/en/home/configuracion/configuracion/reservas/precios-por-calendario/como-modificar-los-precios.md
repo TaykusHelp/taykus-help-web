@@ -1,6 +1,6 @@
 ---
 icon: money-check-dollar-pen
-origen: f11565308974
+origen: 305c4b65b3df
 ---
 # How to change prices
 
@@ -13,6 +13,10 @@ Booking prices depend on the time slots set up in **Calendar prices**. To change
 > **Before you start:** the new price must exist as a Service product. If you haven't created it yet, see:
 >
 > <a href="../../ventas/productos/como-crear-un-producto-tipo-servicio.md" class="button primary" data-icon="box">How to create a Service product</a>
+
+> **Important:** the change applies straight away. If you want the new prices to start on a specific date, see this article:
+>
+> <a href="como-programar-precios-a-partir-de-una-fecha.md" class="button primary">How to schedule prices from a date</a>
 
 Follow these steps:
 
