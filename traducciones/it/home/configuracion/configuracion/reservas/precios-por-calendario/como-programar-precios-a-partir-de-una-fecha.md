@@ -1,6 +1,6 @@
 ---
 icon: calendar-clock
-origen: 3f4290d9c87c
+origen: 4eda9c196e02
 ---
 # Come programmare i prezzi a partire da una data
 
@@ -53,6 +53,10 @@ La prima cosa è creare i prezzi nuovi. Ogni prezzo nuovo deve essere un prodott
 {% step %}
 ### Cambiare i prezzi della copia
 
+Puoi farlo in due modi. Scegli quello che ti è più comodo.
+
+**Opzione 1: cambiare il prodotto di ogni fascia**
+
 * Nella copia, vai alla scheda **Tariffe**.
 * Allarga la colonna **Prodotti** trascinandone il bordo verso destra.
 *   In ogni fascia, clicca nello spazio bianco indicato.<br>
@@ -63,6 +67,18 @@ La prima cosa è creare i prezzi nuovi. Ogni prezzo nuovo deve essere un prodott
     <div align="left"><figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure></div>
 * Cerca il prodotto con il prezzo nuovo, selezionalo e premi **Invio**.
 * Ripeti per ogni fascia.
+
+**Opzione 2: eliminare le fasce copiate e crearle di nuovo**
+
+* Nella copia, vai alla scheda **Tariffe**.
+* Seleziona la casella delle fasce copiate. Per selezionarle tutte insieme, usa la casella dell'intestazione, accanto a **Id**.
+* Clicca sul cestino.
+*   Si apre la finestra **Elimina**. Clicca su **OK**.
+
+    <div align="left"><figure><img src="../../../.gitbook/assets/precios-franjas-borrar.png" alt=""><figcaption></figcaption></figure></div>
+* Crea le fasce con i prezzi nuovi. Si fa come in qualsiasi calendario prezzi: segui il passaggio **Aggiungere le fasce di prezzo** di questo articolo:
+
+  <a href="como-poner-precios-al-horario.md" class="button primary">Come creare un calendario prezzi</a>
 {% endstep %}
 
 {% step %}

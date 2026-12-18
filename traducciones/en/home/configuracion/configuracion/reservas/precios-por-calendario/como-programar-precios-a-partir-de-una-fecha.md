@@ -1,6 +1,6 @@
 ---
 icon: calendar-clock
-origen: 3f4290d9c87c
+origen: 4eda9c196e02
 ---
 # How to schedule prices from a date
 
@@ -53,6 +53,10 @@ The first thing is to create the new prices. Each new price must be a **Service*
 {% step %}
 ### Change the copy's prices
 
+You can do it in two ways. Choose the one you find easier.
+
+**Option 1: change the product of each time slot**
+
 * In the copy, go to the **Prices** tab.
 * Widen the **Products** column by dragging its edge to the right.
 *   In each time slot, click the blank space shown.<br>
@@ -63,6 +67,18 @@ The first thing is to create the new prices. Each new price must be a **Service*
     <div align="left"><figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure></div>
 * Search for the product with the new price, select it and press **Enter**.
 * Repeat for each time slot.
+
+**Option 2: delete the copied time slots and create them again**
+
+* In the copy, go to the **Prices** tab.
+* Tick the box of the copied time slots. To tick them all at once, use the box in the header, next to **Id**.
+* Click the bin.
+*   The **Delete** window opens. Click **OK**.
+
+    <div align="left"><figure><img src="../../../.gitbook/assets/precios-franjas-borrar.png" alt=""><figcaption></figcaption></figure></div>
+* Create the time slots with the new prices. It works the same as in any price calendar: follow the **Add the price time slots** step in this article:
+
+  <a href="como-poner-precios-al-horario.md" class="button primary">How to create a price calendar</a>
 {% endstep %}
 
 {% step %}

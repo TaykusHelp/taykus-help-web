@@ -1,6 +1,6 @@
 ---
 icon: calendar-clock
-origen: 3f4290d9c87c
+origen: 4eda9c196e02
 ---
 # Comment programmer des prix à partir d'une date
 
@@ -53,6 +53,10 @@ La première chose à faire est de créer les nouveaux prix. Chaque nouveau prix
 {% step %}
 ### Changer les prix de la copie
 
+Vous pouvez le faire de deux façons. Choisissez celle qui vous convient le mieux.
+
+**Option 1 : changer le produit de chaque tranche**
+
 * Dans la copie, allez dans l'onglet **Tarifs**.
 * Élargissez la colonne **Produits** en faisant glisser son bord vers la droite.
 *   Dans chaque tranche, cliquez dans l'espace blanc indiqué.<br>
@@ -63,6 +67,18 @@ La première chose à faire est de créer les nouveaux prix. Chaque nouveau prix
     <div align="left"><figure><img src="../../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure></div>
 * Cherchez le produit avec le nouveau prix, sélectionnez-le et appuyez sur **Entrée**.
 * Répétez pour chaque tranche.
+
+**Option 2 : supprimer les tranches copiées et les recréer**
+
+* Dans la copie, allez dans l'onglet **Tarifs**.
+* Cochez la case des tranches copiées. Pour toutes les cocher d'un coup, utilisez la case de l'en-tête, à côté de **ID**.
+* Cliquez sur la corbeille.
+*   La fenêtre **Supprimer** s'ouvre. Cliquez sur **OK**.
+
+    <div align="left"><figure><img src="../../../.gitbook/assets/precios-franjas-borrar.png" alt=""><figcaption></figcaption></figure></div>
+* Créez les tranches avec les nouveaux prix. Cela se fait comme dans n'importe quel calendrier de prix : suivez l'étape **Ajouter les tranches de prix** de cet article :
+
+  <a href="como-poner-precios-al-horario.md" class="button primary">Comment créer un calendrier de prix</a>
 {% endstep %}
 
 {% step %}
